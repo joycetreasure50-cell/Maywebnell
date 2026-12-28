@@ -1,0 +1,213 @@
+/* GENERAL RESET & BASE STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 2px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.align-center {
+  align-items: center;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #000000;
+  border-bottom: 1px solid #333333;
+}
+
+.navbar .logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.btn-app {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  padding: 6px 14px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.btn-app:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* HERO SECTION */
+.hero-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-section h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.hero-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #111111;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.hero-content {
+  padding: 20px;
+  text-align: left;
+  font-size: 13px;
+  color: #cccccc;
+}
+
+.hero-content p {
+  margin-bottom: 10px;
+}
+
+.hero-content strong {
+  color: #ffffff;
+}
+
+/* TRANSPARENCY SECTION */
+.transparency-section h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.transparency-section ul {
+  list-style: none;
+}
+
+.transparency-section li {
+  font-size: 12px;
+  color: #bbbbbb;
+  margin-bottom: 10px;
+}
+
+.transparency-section li strong {
+  color: #ffffff;
+}
+
+/* CARDS SECTION */
+.cards-section .card p {
+  font-size: 12px;
+  color: #cccccc;
+  margin-top: 10px;
+}
+
+/* BANNER SECTIONS */
+.banner-section p {
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+/* EARNINGS SECTION */
+.earnings-section {
+  background-color: #f7e6cd;
+  color: #000000;
+  margin-top: 20px;
+}
+
+.earnings-section h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.earnings-section p {
+  font-size: 14px;
+  color: #333333;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #000000;
+  border-top: 1px solid #222222;
+}
+
+.footer-logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #777777;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  margin: 0 8px;
+}
+
+.footer-links span {
+  color: #444444;
+}
+
+.app-badges {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.app-badges .badge {
+  width: 130px;
+  height: auto;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE BREAKPOINT */
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+}
